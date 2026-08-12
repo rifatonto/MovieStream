@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="MovieStream - Premium movie streaming platform"
+    >
+
+    <title>MovieStream — Watch Movies & Series</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Animation CSS -->
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="navbar" id="navbar">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                MOVIE<span>STREAM</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav-menu">
+
+                <a href="#" class="nav-link active">
+                    Home
+                </a>
+
+                <a href="#trending" class="nav-link">
+                    Movies
+                </a>
+
+                <a href="#series" class="nav-link">
+                    TV Series
+                </a>
+
+                <a href="#genres" class="nav-link">
+                    Genres
+                </a>
+
+                <a href="#my-list" class="nav-link">
+                    My List
+                </a>
+
+            </nav>
+
+            <!-- Right Navigation -->
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon"
+                    id="searchBtn"
+                    aria-label="Search"
+                >
+                    🔍
+                </button>
+
+                <button
+                    class="profile-btn"
+                    aria-label="Profile"
+                >
+                    <span>R</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <main>
+
+        <section class="hero-section" id="heroSection">
+
+            <div class="hero-background" id="heroBackground"></div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    FEATURED MOVIE
+                </span>
+
+                <h1 id="heroTitle">
+                    Shadow Protocol
+                </h1>
+
+                <div class="hero-meta">
+
+                    <span id="heroRating">
+                        ★ 8.9
+                    </span>
+
+                    <span id="heroYear">
+                        2026
+                    </span>
+
+                    <span id="heroDuration">
+                        2h 18m
+                    </span>
+
+                    <span id="heroGenre">
+                        Action
+                    </span>
+
+                    <span id="heroQuality">
+                        HD
+                    </span>
+
+                </div>
+
+                <p
+                    class="hero-description"
+                    id="heroDescription"
+                >
+                    An elite operative is pulled into
+                    a dangerous international conspiracy.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button
+                        class="hero-play-btn"
+                        id="heroPlayBtn"
+                    >
+                        ▶
+                        <span>
+                            Play Now
+                        </span>
+                    </button>
+
+                    <button
+                        class="hero-info-btn"
+                        id="heroInfoBtn"
+                    >
+                        ⓘ
+                        <span>
+                            More Info
+                        </span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SLIDER CONTROLS -->
+
+            <button
+                class="hero-arrow hero-prev"
+                id="heroPrev"
+                aria-label="Previous movie"
+            >
+                ‹
+            </button>
+
+            <button
+                class="hero-arrow hero-next"
+                id="heroNext"
+                aria-label="Next movie"
+            >
+                ›
+            </button>
+
+
+            <!-- DOTS -->
+
+            <div
+                class="hero-dots"
+                id="heroDots"
+            ></div>
+
+        </section>
+
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <section class="content-section">
+                <!-- BROWSE / GENRE FILTER -->
+
+                <div
+                    class="browse-section"
+                    id="browse"
+                >
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <span class="section-label">
+                                BROWSE
+                            </span>
+
+                            <h2>
+                                Explore Movies
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="genre-filters"
+                        id="genreFilters"
+                    >
+
+                        <button
+                            class="genre-btn active"
+                            data-genre="all"
+                        >
+                            All
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="action"
+                        >
+                            Action
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="sci-fi"
+                        >
+                            Sci-Fi
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="romance"
+                        >
+                            Romance
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="thriller"
+                        >
+                            Thriller
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="crime"
+                        >
+                            Crime
+                        </button>
+
+                        <button
+                            class="genre-btn"
+                            data-genre="drama"
+                        >
+                            Drama
+                        </button>
+
+                    </div>
+
+
+                    <div
+                        class="browse-grid"
+                        id="browseMovies"
+                    ></div>
+
+                </div>
+
+                <!-- CONTINUE WATCHING -->
+
+                <div
+                    class="movie-section continue-section"
+                    id="continueSection"
+                >
+
+                    <div class="section-header">
+
+                        <div>
+
+                            <span class="section-label">
+                                KEEP WATCHING
+                            </span>
+
+                            <h2>
+                                Continue Watching
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="continue-grid"
+                        id="continueMovies"
+                    ></div>
+
+                </div>
+            <!-- TRENDING -->
+
+            <div
+                class="movie-section"
+                id="trending"
+            >
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            DISCOVER
+                        </span>
+
+                        <h2>
+                            Trending Now
+                        </h2>
+                    </div>
+
+                    <button class="view-all">
+                        View All →
+                    </button>
+
+                </div>
+
+                <div
+                    class="movie-grid"
+                    id="trendingMovies"
+                >
+                    <!-- Movies generated by JavaScript -->
+                </div>
+
+            </div>
+
+
+            <!-- POPULAR -->
+
+            <div
+                class="movie-section"
+                id="popular"
+            >
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            MOST WATCHED
+                        </span>
+
+                        <h2>
+                            Popular Movies
+                        </h2>
+                    </div>
+
+                    <button class="view-all">
+                        View All →
+                    </button>
+
+                </div>
+
+                <div
+                    class="movie-grid"
+                    id="popularMovies"
+                >
+                    <!-- Movies generated by JavaScript -->
+                </div>
+
+            </div>
+
+
+            <!-- SERIES -->
+
+            <div
+                class="movie-section"
+                id="series"
+            >
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            BINGE WATCH
+                        </span>
+
+                        <h2>
+                            Popular TV Series
+                        </h2>
+                    </div>
+
+                    <button class="view-all">
+                        View All →
+                    </button>
+
+                </div>
+
+                <div
+                    class="movie-grid"
+                    id="seriesMovies"
+                >
+                    <!-- Series generated by JavaScript -->
+                </div>
+
+            </div>
+
+
+            <!-- GENRES -->
+
+            <div
+                class="movie-section"
+                id="genres"
+            >
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            EXPLORE
+                        </span>
+
+                        <h2>
+                            Browse by Genre
+                        </h2>
+                    </div>
+
+                </div>
+
+                <div class="genre-grid">
+
+                    <button class="genre-card">
+                        <span>🎬</span>
+                        Action
+                    </button>
+
+                    <button class="genre-card">
+                        <span>😂</span>
+                        Comedy
+                    </button>
+
+                    <button class="genre-card">
+                        <span>❤️</span>
+                        Romance
+                    </button>
+
+                    <button class="genre-card">
+                        <span>👻</span>
+                        Horror
+                    </button>
+
+                    <button class="genre-card">
+                        <span>🚀</span>
+                        Sci-Fi
+                    </button>
+
+                    <button class="genre-card">
+                        <span>🕵️</span>
+                        Thriller
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MY LIST -->
+
+            <div
+                class="movie-section"
+                id="my-list"
+            >
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            YOUR COLLECTION
+                        </span>
+
+                        <h2>
+                            My List
+                        </h2>
+                    </div>
+
+                </div>
+
+                <div
+                    class="movie-grid"
+                    id="myListMovies"
+                >
+                    <div class="empty-list">
+                        <span>♡</span>
+
+                        <h3>
+                            Your list is empty
+                        </h3>
+
+                        <p>
+                            Add movies to your list and
+                            they'll appear here.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    MOVIE<span>STREAM</span>
+                </a>
+
+                <p>
+                    Your premium destination for
+                    movies and series.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#">
+                    Privacy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+                <a href="#">
+                    Help
+                </a>
+
+                <a href="#">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 MovieStream. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+    <script src="js/tmdb.js"></script>
+    <script src="js/movies.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/watchlist.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/details.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/progress.js"></script>
+    
+
+</body>
+</html>
